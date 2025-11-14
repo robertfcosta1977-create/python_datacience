@@ -1,0 +1,20 @@
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de Build/Compilação
+*.pyc
+__pycache__/
+
+# Arquivos de Log e Cache
+*.log
+.coverage
+.cache
+
+# Ambientes Virtuais (VENV)
+# Descomente a linha que corresponde ao nome da sua pasta de ambiente virtual
+# venv/
+# .venv/
+
+# Arquivos de Dados Sensíveis (exemplo)
+# secrets.json
