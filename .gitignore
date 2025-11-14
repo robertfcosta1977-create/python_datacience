@@ -1,20 +1,17 @@
-# Arquivos de Sistema Operacional
-.DS_Store
-Thumbs.db
+# Ambiente Virtual (NÃO deve ser enviado para o Git)
+venv/
+env/
+.venv/
 
-# Arquivos de Build/Compilação
+# Arquivos de Cache e Compilação do Python
 *.pyc
 __pycache__/
 
-# Arquivos de Log e Cache
-*.log
-.coverage
-.cache
+# Checkpoints do Jupyter Notebook
+.ipynb_checkpoints/
 
-# Ambientes Virtuais (VENV)
-# Descomente a linha que corresponde ao nome da sua pasta de ambiente virtual
-# venv/
-# .venv/
-
-# Arquivos de Dados Sensíveis (exemplo)
-# secrets.json
+# Arquivos de Sistema e IDEs (macOS, Windows, VS Code, etc.)
+.DS_Store
+.vscode/
+.idea/
+desktop.ini
